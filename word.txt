@@ -1,0 +1,5 @@
+countries:india,france,germany,china,japan,australia,canada,brazil,italy,russia,spain,usa,mexico,england
+fruits:apple,banana,mango,orange,grapes,watermelon,kiwi,pineapple,strawberry,guava
+animals:lion,tiger,elephant,giraffe,monkey,dog,cat,deer,cheetah,horse
+sports:cricket,football,tennis,hockey,baseball,badminton,basketball,rugby,golf
+movies:inception,avatar,titanic,interstellar,gladiator,up,shrek,frozen,moana

@@ -1,0 +1,16 @@
+countries:india,france,germany,china,japan,australia,canada,brazil,italy,russia,spain,usa,mexico,england
+cities:paris,delhi,mumbai,london,newyork,toronto,rome,sydney,tokyo,moscow,dubai,berlin
+fruits:apple,banana,mango,orange,grapes,watermelon,kiwi,pineapple,strawberry,guava,pear,cherry
+animals:lion,tiger,elephant,giraffe,monkey,dog,cat,deer,cheetah,horse,zebra,fox,wolf
+colors:red,blue,green,yellow,black,white,purple,pink,orange,grey,brown
+sports:cricket,football,tennis,hockey,badminton,baseball,golf,boxing,swimming,running
+movies:sholay,dangal,pk,lagaan,3idiots,chakdeindia,queen,barfi,zindaginamilegidobara,yehjawaanihaiDeewani,
+kabirsingh,taarezameenpar,kalhoonaaho,munnabhaiMBBS,ghajini,omshantiom,devdas,swades,raazi,rockstar,highway,
+andhadhun,stree,gangsofwasseypur,kabhiKhushiKabhiGham,dilchahtahai,dilse,bajiraomastani,padmavat,
+ramleela,baahubali,rrr,kalki2898ad,animal,war,hrithik,don,kuchkuchhotahai,ddlj,kabirsingh,heropanti,
+studentoftheyear,tigerzindaHai,sultan
+food:pizza,burger,pasta,noodles,sandwich,dosa,idli,samosa,paratha,curry,steak,salad,soup
+programming:c,java,python,html,css,javascript,php,ruby,swift,kotlin,typescript,go,rust
+vehicles:car,bike,train,airplane,truck,bus,ship,boat,helicopter,cycle,scooter
+countries_asia:india,china,japan,southkorea,thailand,nepal,singapore,malaysia,indonesia,vietnam,pakistan
+countries_europe:france,germany,italy,spain,portugal,switzerland,netherlands,belgium,sweden,norway,poland
